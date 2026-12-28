@@ -12,7 +12,7 @@ jobs:
       - name: Export APK
         shell: bash
         run: |
-          if [ -f THE_LAST_HOWL_v3.zip ]; then unzip -oq THE_LAST_HOWL_v3.zip; fi
+          if [ -f THE_LAST_HOWL.zip ]; then unzip -oq THE_LAST_HOWL.zip; fi
           PROJECT=$(find . -name project.godot -print -quit)
           if [ -z "$PROJECT" ]; then
             echo "project.godot is missing from the repository"
